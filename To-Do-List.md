@@ -3,12 +3,12 @@
 ### Watson Tungjunyatham
 * Create a design plan document
 
-    Similar to a use case diagram, we must have a design plan that describes what must be developed, implemented, and tested in the future. The design plan may include: a tentative schedule that describes what each team member must do within a particular time-frame, a list of features to be implemented, and any other miscellaneous minutiae that can help expedite the development process.
+    Much like a use case diagram, we must have a design plan that describes what should be developed, implemented, and tested in the future. The design plan may include: a tentative schedule that describes what each team member must do within a particular time-frame, a list of features to be implemented, and any other miscellaneous details that can help expedite the development process.
 
 ### Nick Morley
 * Research different methods to link database and interface (core design)
 
-    Though this task does require functional XML tags and user interface (courtesy of Colin and Kevin), Nick can prepare ahead of time by researching how to combine these two elements by studying relevant resources online.
+    Though this task does require functional XML tags and GUI (courtesy of Colin and Kevin), Nick can prepare ahead of time by researching how to combine these two elements by studying relevant resources online.
 
 ### Colin Mart
 * Design XML tags for simple multiple-choice questions
