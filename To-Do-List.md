@@ -23,4 +23,6 @@
     A functional prototype of a GUI that follows the principles outlined in Ch. 2 of SE will give us a solid starting point for our future GUI design.
 
 ### Shaoyu Pei
-* TBA
+* Research and create a prototype demonstrating multiplayer
+
+    This task is, perhaps, broader than the other current goals assigned, but eventually we will need multiplayer as a feature, so it would be ideal to get the basics of it established as early as possible.
