@@ -1,4 +1,21 @@
-## Week of 9/20-9/27
+# Week of 10/25-11/01
+
+### Watson Tungjunyatham
+* ayyy lmao
+
+### Nick Morley
+* Organize refactoring with Colin in Jerry branch
+
+### Colin Mart
+* Organize refactoring with Nick in Jerry branch
+
+### Kevin Ngo
+* Branch off and improve usage for UI and aesthetics
+
+### Shaoyu Pei
+* Research multiplayer so when we do some multiplayer stuff we got a good grasp of things :)
+
+# Week of 9/20-9/27
 
 ### Watson Tungjunyatham
 * Create a design plan document
