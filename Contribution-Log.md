@@ -18,7 +18,7 @@
 * Kevin branched from master to add prototype scripts for GUI
 * Colin branched from master to work on XML interactivity
 * Watson worked on adding XML demonstration and function calling
-* Nick filled in the Core skeleton with functions ready to test
+* Nick filled in the core skeleton with functions ready to test and refactored core module
 * Group members worked together for 4 hours on Saturday
 
 ### Week 10/11 - 10/17
