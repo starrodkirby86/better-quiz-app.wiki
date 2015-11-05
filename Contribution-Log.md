@@ -1,13 +1,27 @@
+### Week 11/01 - 11/07
+
+* Watson refactored code in master
+* Kevin added exception handling for deck generation function
+* Nick added outline for game flow in master scripts
+* Pei began work on more efficient random function
+
 ### Week 10/25 - 10/31
 
+* Nick merged pull request from core module into master, added framework for deck generation, refactored core module branch to match current architecture, and refactored terminology in scripts
+* Watson added XML code from Jerry branch into master, removed obsolete files, and added function for random deck generation
+* Kevin added sample time complexity quiz XML file
+* Pei continued research on Unity multiplayer
 
 ### Week 10/18 - 10/24
 
-* Kevin branch from master to add prototype scripts for GUI
+* Kevin branched from master to add prototype scripts for GUI
+* Colin branched from master to work on XML interactivity
+* Watson worked on adding XML demonstration and function calling
 
 ### Week 10/11 - 10/17
 
 * Watson refactored Nick's template files
+* Pei began research on Unity's multi-player capabilities
 
 ### Week 10/04 - 10/10
 
