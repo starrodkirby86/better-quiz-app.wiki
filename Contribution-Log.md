@@ -1,6 +1,6 @@
 ### Week 11/01 - 11/07
 
-* Watson refactored code in master and fixed assertions in skeleton branch
+* Watson refactored code in master, fixed assertions in skeleton branch, and added Smash Brothers sample quiz
 * Kevin added exception handling for deck generation function
 * Nick added outline for game flow in master scripts
 * Pei began work on more efficient random function
@@ -9,8 +9,9 @@
 
 * Nick merged pull request from core module into master, added framework for deck generation, refactored core module branch to match current architecture, and refactored terminology in scripts
 * Watson added XML code from Jerry branch into master, removed obsolete files, and added function for random deck generation
-* Kevin added sample time complexity quiz XML file
+* Kevin added sample time complexity quiz XML file and continued work on Unity GUI
 * Pei continued research on Unity multi-player
+* Group members worked together for 4 hours on Saturday
 
 ### Week 10/18 - 10/24
 
@@ -18,12 +19,14 @@
 * Colin branched from master to work on XML interactivity
 * Watson worked on adding XML demonstration and function calling
 * Nick filled in the Core skeleton with functions ready to test
+* Group members worked together for 4 hours on Saturday
 
 ### Week 10/11 - 10/17
 
 * Watson refactored Nick's template files
 * Pei began research on Unity's multi-player capabilities
 * Colin completed first demonstration of XML file loading in Unity
+* Group members worked together for 4 hours on Saturday
 
 ### Week 10/04 - 10/10
 
