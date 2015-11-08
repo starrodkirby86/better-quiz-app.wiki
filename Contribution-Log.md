@@ -1,9 +1,10 @@
 ### Week 11/01 - 11/07
 
 * Watson refactored code in master, fixed assertions in skeleton branch, and added Smash Brothers sample quiz
-* Kevin added exception handling for deck generation function
-* Nick added outline for game flow in master scripts
-* Pei began work on more efficient random function
+* Kevin added exception handling for deck generation function and weight randomization function
+* Nick added outline for game flow in master scripts and improved game flow in core script
+* Pei began work on more efficient random function and user preference for question difficulty
+* Group members worked together for 4 hours on Saturday
 
 ### Week 10/25 - 10/31
 
