@@ -1,3 +1,12 @@
+# From 11/19 - Onwards
+
+### Final Goals
+
+* Parsing different question types
+* Finishing timer functionality
+* Finishing weighted/difficulty card drawing
+* Making it pretty (graphics, polish, etc.)
+
 # Week of 10/25-11/01
 
 ### Watson Tungjunyatham
