@@ -1,7 +1,7 @@
 ### Week 11/08 - 11/14
 
-* Nick worked on improving game GUI functionality, 
-* Watson worked on game over screen behavior
+* Nick worked on improving game GUI functionality and refactored grading code
+* Watson worked on game over screen behavior and added timer functionality
 * Colin worked on creating graphics for the game
 * Pei worked on creating difficulty weighted card generation
 * Game is now almost fully functional, with a few more bells and whistles left to complete
