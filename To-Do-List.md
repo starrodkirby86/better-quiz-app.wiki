@@ -6,6 +6,9 @@
 * Finishing timer functionality
 * Finishing weighted/difficulty card drawing
 * Making it pretty (graphics, polish, etc.)
+* Creating all necessary requirements documentation
+* Creating presentation slide
+* Presentation rehearsal
 
 # Week of 10/25-11/01
 
