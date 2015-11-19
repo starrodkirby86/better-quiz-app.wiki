@@ -1,6 +1,10 @@
 ### Week 11/08 - 11/14
 
-* W
+* Nick worked on improving game GUI functionality, 
+* Watson worked on game over screen behavior
+* Colin worked on creating graphics for the game
+* Pei worked on creating difficulty weighted card generation
+* Game is now almost fully functional, with a few more bells and whistles left to complete
 
 ### Week 11/01 - 11/07
 
@@ -8,7 +12,7 @@
 * Kevin added exception handling for deck generation function and weight randomization function
 * Nick added outline for game flow in master scripts, added cache loading in core, established the state-machine structure of the project, and improved game flow in core script
 * Pei began work on more efficient random function and user preference for question difficulty
-* Group members worked together for 6 hours on Saturday
+* Group members worked together for 14 hours on Saturday/Sunday
 
 ### Week 10/25 - 10/31
 
