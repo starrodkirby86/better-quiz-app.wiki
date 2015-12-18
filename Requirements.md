@@ -14,4 +14,10 @@ The user shall be able to select a username and specify the amount of questions 
 
 ## Questions Screen
 
-The user shall be able to read
+The user shall be presented with questions (cards) randomly chosen from the database. 
+The user shall be provided an input box to input their response to the question presented. 
+The user shall be notified whether or not their input is the correct answer to the question.
+
+## Results Screen
+
+The user shall be provided the amount of questions they correctly answered out of total questions given in the form of a percentage score, and the questions they correctly and incorrectly answered shall be provided.
