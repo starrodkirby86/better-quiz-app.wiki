@@ -1,1 +1,1 @@
-![](http://i.imgur.com/99GERyH.gif)
+![](https://raw.githubusercontent.com/starrodkirby86/better-quiz-app/master/Assets/Resources/Placeholders/temptitle.png)
