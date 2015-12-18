@@ -1,3 +1,17 @@
+### Week 11/30 - 12/03
+
+* Presentation on December 3!
+* Colin finished game visuals
+* Watson merged pull request from new-game+ and polished/fixed some minor issues
+* Kevin made quiz questions for the presentation and updated the readme.md file
+* Everyone made preparations for the presentation in their own way, including powerpoints and rehearsals
+
+### Week 11/15 - 11/28
+
+* Watson added resources and added timer changes
+* Colin continued work on game visuals
+* Kevin changed some of the quiz questions
+
 ### Week 11/08 - 11/14
 
 * Nick worked on improving game GUI functionality and refactored grading code
