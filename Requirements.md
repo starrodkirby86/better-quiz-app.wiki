@@ -6,7 +6,9 @@ The application shall load all necessary game files (game core, cards) before lo
 
 ## Start Screen
 
-The user shall be able to select **New Game** to launch the game options screen. The user shall be able to select **Options** to access and modify pre-game options.
+The user shall be able to select **New Game** to launch the game options screen. 
+
+The user shall be able to select **Options** to access and modify pre-game options.
 
 ## Game Options Screen
 
@@ -15,7 +17,9 @@ The user shall be able to select a username and specify the amount of questions 
 ## Questions Screen
 
 The user shall be presented with questions (cards) randomly chosen from the database. 
+
 The user shall be provided an input box to input their response to the question presented. 
+
 The user shall be notified whether or not their input is the correct answer to the question.
 
 ## Results Screen
